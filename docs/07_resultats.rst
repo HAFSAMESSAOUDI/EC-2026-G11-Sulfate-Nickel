@@ -72,3 +72,32 @@ Comparaison des 30 courants
    :header-rows: 1
 
 L’écart maximal, voisin de 5 × 10⁻¹² g, relève de l’arrondi numérique. Les masses sèches sont imposées aux deux modèles. La concordance ne teste donc ni la solubilité, ni les coefficients de partage du magnésium.
+
+Contrôle des impuretés sur solide sec
+---------------------------------------
+
+Les analyses ICP-OES proviennent des tableaux 5 et 7 de [CA23]_. Les trois colonnes expérimentales retenues correspondent au solide initial puis aux solides lavés après chaque repulpage. Les valeurs publiées en g/kg sont multipliées par 1 000 pour obtenir des mg/kg de solide sec.
+
+.. figure:: _static/impuretes.svg
+   :width: 100%
+   :alt: Évolution du magnésium, du cuivre et du zinc après chaque repulpage
+
+   Le premier cycle concentre l’essentiel de la baisse du magnésium et du zinc.
+
+.. csv-table:: Teneurs élémentaires en mg/kg de solide sec
+   :file: ../Resultats/teneurs.csv
+   :header-rows: 1
+
+La somme des six éléments suivis passe de 2 590 à 470 mg/kg. Le sodium affiché à zéro correspond à la précision publiée. La somme ne représente ni tous les contaminants ni la masse de leurs sels. **Il serait incorrect d’en déduire une pureté de 99,953 %.** Il faut aussi noter la remontée du calcium de 60 à 80 mg/kg au second cycle.
+
+.. csv-table:: Nickel de la figure 4 et inventaires estimés sur les solides
+   :file: ../Resultats/inventaires.csv
+   :header-rows: 1
+
+La masse d’une impureté en mg s’obtient en multipliant sa teneur en g/kg par la masse sèche en g. Les deux dernières colonnes comparent chaque étape à la précédente. Ces inventaires combinent les teneurs des tableaux avec les masses de la figure 4. Ce sont des estimations sur les solides, sans fermeture indépendante des flux liquides.
+
+Le Mg passe de 1 260 à 190 mg/kg, soit **84,92 % de baisse du titre**. Son inventaire estimé passe de 262,58 à 28,18 mg, soit environ 89,27 % de baisse. La différence provient de la diminution de la masse de cristaux. Les chiffres du résumé de [CA23]_ ne sont pas utilisés comme facteurs multiplicatifs.
+
+**Contrôle de cohérence du nickel.** Le tableau 7 donne 236,60 g Ni/kg après le dernier lavage. La figure 4 donne 33,1 g pour 148,3 g, soit 223,20 g/kg, proche des 223,30 g/kg calculés pour l’hexahydrate pur. L’écart avec l’analyse ICP-OES mérite une vérification de la base de séchage et du degré d’hydratation. Le bilan du Ni conserve les valeurs de la figure 4.
+
+Pour juger la conformité, comparer séparément les 190 mg/kg de Mg, 40 mg/kg de Cu et 150 mg/kg de Zn aux limites du client, avec les incertitudes et les limites de quantification. En l’absence de spécification et d’analyses propres au lot, le verdict reste indéterminé.

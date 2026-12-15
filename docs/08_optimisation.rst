@@ -26,7 +26,7 @@ La vapeur se condense près de 50 °C. Un échangeur passif ne peut pas fournir 
 Rendement et pureté
 --------------------------------------------------------------------------------
 
-Le premier repulpage conserve 86,5 % du nickel des solides et le second 82,3 %. Dans les essais de [CA23]_, les éliminations de Mg rapportées pour ces deux étapes sont respectivement d’environ 77 % et 26 %. La seconde étape doit donc être justifiée par la teneur résiduelle après la première. Une mesure de Mg sur solide sec après chaque filtration permettrait de décider si le second traitement est indispensable.
+Le premier repulpage conserve 86,5 % du nickel des solides et le second 82,3 %. Le résumé de [CA23]_ annonce 77 % et 26 % d’élimination du Mg. Les titres des solides lavés des tableaux 5 et 7 donnent des diminutions de 82,54 % et 13,64 %. Les deux séries ne sont pas interchangeables. Pour le second cycle, la baisse du titre de Mg de 30 mg/kg accompagne une diminution de 7,1 g de nickel dans les solides. La seconde étape doit donc être justifiée par la teneur résiduelle après la première. Une mesure de Mg sur solide sec après chaque filtration permettrait de décider si le second traitement est indispensable.
 
 Une réduction de l’évaporation de 60 à 55 % économise environ 185 kJ. Elle réduit aussi la concentration. Sans loi de solubilité validée, le rendement associé reste inconnu. Les scénarios à évaporation variable ne reprennent donc pas les 148,3 g du cas nominal.
 

@@ -60,3 +60,18 @@ En convertissant F et V en kg, on estime les besoins de préchauffage et de vapo
    Q_{ext} = F c_p (T_f-T_i) + (1-\eta) V \lambda
 
 Les valeurs retenues pour le calcul exploratoire sont 3,8 kJ/(kg·K) pour la capacité thermique de la solution et 2 382 kJ/kg pour la chaleur latente approchée de l’eau à 50 °C. Ces deux valeurs sont des hypothèses de calcul. Le paramètre η représente la fraction de chaleur latente effectivement valorisée. Les pertes, la chaleur de cristallisation, le séchage, l’agitation, le vide et le travail de compression sont exclus. Le résultat porte sur la concentration seule.
+
+Contrôle indépendant du bilan de cristallisation
+------------------------------------------------
+
+Peut-on retrouver les 208,4 g de cristaux de la figure 4 sans imposer cette masse au calcul ? Considérons le mélange avant lavage comme la somme d’un liquide de titre massique en nickel x et de cristaux purs de titre y. En l’absence de perte de Ni et de prélèvement, la masse totale restante M vaut 972,122 g. La conservation du nickel donne la masse cristallisée B.
+
+.. math::
+
+   133{,}4 = x(M-B)+yB, \qquad B = (133{,}4-xM)/(y-x)
+
+La fraction y vaut 58,6934 / (154,75 + 6 × 18,01528) = 0,22330. Avec le titre du liquide après maturation de 134,13 g Ni/kg (tableau 2 de [CA23]_), le calcul donne **33,75 g avant lavage**. Le titre à 60 % d’évaporation, 137,84 g/kg, dépasse même le titre maximal du mélange sans cristaux de 137,23 g/kg environ. Le programme rejette ce cas au lieu d’afficher une masse négative.
+
+Pour obtenir directement 208,4 g de solide contenant 46,5 g de Ni sur la même base et sans rinçage, il faudrait un liquide à 113,78 g Ni/kg. Cette valeur est une condition de fermeture et non une solubilité mesurée. La figure 4 porte sur le solide sec après lavage. Les prélèvements, les masses exactes d’eau et de liquide retenu ainsi que les bases analytiques doivent être réconciliés avant de comparer les deux étapes. La masse de 208,4 g reste une cible de calibration.
+
+Le modèle ne dispose pas d’une série de solubilités mesurées à plusieurs températures. Les titres à différents taux d’évaporation et à température constante ne peuvent pas servir à tracer une courbe de solubilité en fonction de la température.

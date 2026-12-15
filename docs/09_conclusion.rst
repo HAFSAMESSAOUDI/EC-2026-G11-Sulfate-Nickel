@@ -15,4 +15,6 @@ Priorités expérimentales
 3. Comparer les analyses à un cahier des charges identifié avant de conclure à la qualité batterie.
 4. Tester un recyclage avec purge en suivant le bilan du Mg et la récupération nette de nickel. Mesurer les économies thermiques après déduction des auxiliaires.
 
+Sur les données bibliographiques, le dernier repulpage abaisse le titre de Mg de 220 à 190 mg/kg. Il faut vérifier si ce gain justifie la perte de nickel et surveiller le calcium.
+
 La décision prioritaire concerne le second repulpage. Sa suppression ne peut être étudiée qu’après vérification de la pureté des cristaux obtenus à l’issue du premier.

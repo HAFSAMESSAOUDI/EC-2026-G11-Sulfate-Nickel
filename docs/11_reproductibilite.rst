@@ -19,6 +19,8 @@ Ordre des opérations
    py -3.12 -m venv .venv
    .\.venv\Scripts\python.exe -m pip install -r docs/requirements.txt
    .\.venv\Scripts\python.exe Python/modele.py
+   .\.venv\Scripts\python.exe Python/purete.py
+   .\.venv\Scripts\python.exe Python/test_purete.py
    .\.venv\Scripts\python.exe Python/figures.py
    .\.venv\Scripts\python.exe GUI/app.py
 
