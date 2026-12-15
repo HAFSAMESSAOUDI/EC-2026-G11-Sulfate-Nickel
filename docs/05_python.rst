@@ -1,19 +1,37 @@
 Développement et simulation avec Python
-=======================================
+==========================================================================================
 
-Décrire l'architecture du code, les méthodes numériques, les dépendances et les données.
-Indiquer les commandes d'installation et d'exécution réellement utilisées.
+Organisation du calcul
+--------------------------------------------------------------------------------
 
-Expliquer la correspondance entre les équations et les fonctions du code.
-Présenter les contrôles de fermeture des bilans, de cohérence physique et de convergence.
+Le script :download:`modele.py <../Python/modele.py>` utilise uniquement la bibliothèque standard. La fonction `bilan()` suit les courants de gauche à droite. Elle part de la masse de nickel et du titre de la solution, puis applique les trois séparations successives. Seuls les deux derniers cycles reçoivent un ajout de solution saturée.
 
-Un extrait peut être inclus avec ``literalinclude`` ; adapter le chemin au code réel :
+Le calcul Python reconstruit les masses sans lire les résultats de DWSIM. La fonction `export()` ouvre le fichier de référence après reconstruction pour comparer les courants par nom. Les deux modèles partagent les mêmes cibles expérimentales. Leur accord contrôle l’implémentation des équations.
 
-.. code-block:: rst
+Calcul thermique
+--------------------------------------------------------------------------------
 
-   .. literalinclude:: ../Python/modele.py
-      :language: python
-      :linenos:
+.. literalinclude:: ../Python/modele.py
+   :language: python
+   :pyobject: energie
+   :linenos:
 
-L'inclusion présente du code sans l'exécuter. La compilation initiale n'importe
-aucun module scientifique du groupe.
+Les bornes de 50 à 65 % et de 0 à 30 % délimitent l’exploration proposée. La fonction renvoie la masse de vapeur en g, la chaleur brute et l’apport externe en kJ. Elle ne recalcule aucune masse de cristaux lorsque le taux d’évaporation change.
+
+Vérifications numériques
+--------------------------------------------------------------------------------
+
+Le script vérifie la positivité et la finitude des masses, la fermeture globale à 10⁻⁶ g et la correspondance des 30 noms de flux. Les équations sont explicites, sans itération ni tolérance de convergence d’un solveur non linéaire. Le calcul s’arrête si les données de référence ne correspondent plus au réseau.
+
+.. literalinclude:: ../Python/modele.py
+   :language: python
+   :pyobject: bilan
+   :linenos:
+
+Depuis la racine du dossier extrait, exécuter la commande suivante.
+
+.. code-block:: powershell
+
+   python Python/modele.py
+
+Le script renouvelle les tableaux de comparaison et de scénarios. Les températures et puissances du journal DWSIM restent des observations séparées.

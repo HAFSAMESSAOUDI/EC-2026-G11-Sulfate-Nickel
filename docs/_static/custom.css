@@ -1,7 +1,14 @@
-body { color: #18314a; font-family: system-ui, sans-serif; }
-div.body h1, div.body h2, div.body h3 { color: #075985; font-family: system-ui, sans-serif; }
-div.body h1 { border-bottom: 3px solid #0e7490; padding-bottom: .6em; }
-a { color: #0369a1; }
-div.body { max-width: 920px; }
-table.docutils { display: block; overflow-x: auto; font-size: .9rem; }
-div.admonition { border-left: 4px solid #0e7490; background: #f0f9ff; }
+
+body{background:white;color:#3e4349}
+div.body{font-family:Georgia,'Times New Roman',serif;font-size:17px;line-height:1.42;color:#3e4349;padding:0 30px}
+div.body h1,div.body h2,div.body h3,div.sphinxsidebar h1,div.sphinxsidebar h3{font-family:Georgia,'Times New Roman',serif;color:#3e4349;line-height:1.22}
+div.body h1{font-size:2.35em;font-weight:400}div.body h2{font-size:1.8em;margin-top:1em;font-weight:400}
+div.sphinxsidebar{font-family:Georgia,serif;font-size:16px;line-height:1.5;overflow-y:auto;max-height:94vh}
+div.sphinxsidebarwrapper{padding:4px 17px 30px 10px}
+div.sphinxsidebar h1.logo{font-size:1.66em;line-height:1.42;overflow-wrap:anywhere}
+div.sphinxsidebar li{margin:3px 0}div.sphinxsidebar li li{font-size:.93em}
+div.body .math{text-align:center;font-family:Georgia,serif;font-size:1.1em;font-style:italic;margin:1em 0;overflow:auto}
+div.body table.docutils{display:block;overflow:auto;font-size:15px;border:0}
+table.docutils th,table.docutils td{padding:7px 9px;border:1px solid #dde1e4}table.docutils th{background:#eef1f3}
+div.body img{max-width:100%;height:auto}div.body pre{overflow:auto;font-size:14px}
+@media(max-width:875px){div.sphinxsidebar{position:static;max-height:none;background:#f3f4f5;color:#333}div.sphinxsidebar a,div.sphinxsidebar h1.logo a{color:#333}div.body{padding:0 12px}div.body h1{font-size:1.85em}}

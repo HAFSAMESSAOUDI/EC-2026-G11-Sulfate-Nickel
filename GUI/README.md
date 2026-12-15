@@ -1,5 +1,3 @@
-# Interface graphique
+# Interface thermique locale
 
-Déposer tout le code de la GUI. Préciser l'outil retenu, les dépendances, la commande de lancement, les entrées avec unités, les plages de validité et l'interprétation des sorties.
-
-Ajouter un scénario de démonstration reproductible et des captures dans `docs/_static/`. Ajouter ici et dans le README principal un lien d'application uniquement lorsqu'un déploiement fonctionnel existe.
+Avec Python 3.11.9 et Tk 8.6, exécuter `python GUI/app.py` depuis la racine. Tester `python -m tkinter` si Tk est absent. L’interface utilise le modèle du dossier Python. Aucun serveur ni compte en ligne n’est nécessaire.
