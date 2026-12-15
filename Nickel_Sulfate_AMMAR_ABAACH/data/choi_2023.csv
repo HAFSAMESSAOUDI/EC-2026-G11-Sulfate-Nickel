@@ -1,0 +1,6 @@
+stage,evaporation_pct,Ni_g_kg_solution,Mg_g_kg_solution
+feed,0,70.11,0.87
+liquid,25,99.35,1.00
+liquid,50,134.06,1.32
+liquid,60,137.84,1.76
+after_overnight,60,134.13,1.72

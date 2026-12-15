@@ -1,1 +1,31 @@
-scenario,grandeur,unite,valeur_DWSIM,valeur_Python,ecart_absolu,ecart_relatif_pct,reference_et_commentaire
+Courant,DWSIM (g),Python (g),Écart absolu (g)
+Solution NiSO4,1902.724,1902.724,1.36e-12
+50 C,1902.724,1902.724,1.36e-12
+Diphasique,1902.724,1902.724,1.36e-12
+Vapeur H2O,930.602,930.602,4.55e-13
+Condensat,930.602,930.602,4.55e-13
+Concentre,972.122,972.122,2.27e-13
+Retour a 1 atm,972.122,972.122,2.27e-13
+Suspension,972.122,972.122,2.27e-13
+Eau DI 1,21.937,21.937,3.91e-14
+Vers filtre 1,994.059,994.059,3.41e-13
+Eaux meres,774.690,774.690,2.27e-13
+Gateau 1,219.368,219.368,3.98e-13
+Humidite 1,10.968,10.968,1.60e-14
+Cristaux 208.4 g,208.400,208.400,0.00e+00
+NiSO4 sature 1,1180.933,1180.933,3.41e-12
+Pulpe 1,1389.333,1389.333,3.41e-12
+Eau DI 2,18.937,18.937,3.91e-14
+Vers filtre 2,1408.270,1408.270,3.41e-12
+Filtrat 1,1218.902,1218.902,5.00e-12
+Gateau 2,189.368,189.368,3.98e-13
+Humidite 2,9.468,9.468,3.55e-15
+Cristaux 179.9 g,179.900,179.900,0.00e+00
+NiSO4 sature 2,1019.433,1019.433,3.30e-12
+Pulpe 2,1199.333,1199.333,3.18e-12
+Eau DI 3,15.611,15.611,2.13e-14
+Vers filtre 3,1214.944,1214.944,2.73e-12
+Filtrat 2,1058.839,1058.839,2.05e-12
+Gateau 3,156.105,156.105,2.27e-13
+Humidite 3,7.805,7.805,1.69e-14
+NiSO4.6H2O | 148.3 g,148.300,148.300,0.00e+00

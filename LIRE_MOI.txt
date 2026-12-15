@@ -1,0 +1,9 @@
+GROUPE 11  |  ABAACH Maroua et AMMAR Olaya
+Extraire toute l’archive puis ouvrir docs/_build/html/index.html.
+Les onze chapitres modifiables sont dans docs, au format .rst.
+Les répertoires DWSIM, Python, GUI et Resultats accompagnent la documentation.
+Les commandes de reproduction et de compilation figurent au chapitre 11.
+Pour GitHub, déposer les sources sur une branche sans inclure docs/_build.
+Avant la revue, préciser les contributions de chacune et le commit de référence.
+La concordance des masses repose sur les données publiées. La qualité batterie
+et les équilibres de cristallisation n’ont pas été validés expérimentalement.

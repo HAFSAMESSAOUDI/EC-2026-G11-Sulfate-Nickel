@@ -1,0 +1,60 @@
+﻿DWSIM 9.0.4 | 58/58 | g par lot | P en Pa
+Ecart maximal par operation (g) = 8.19e-12
+NiSO4.6H2O | 148.3 g True  g=148,3 P=101325
+Humidite 3 True  g=7,80526315789474 P=101325
+Q-D3 True 
+D-103 Sechage True 
+Gateau 3 True  g=156,105263157895 P=101325
+Filtrat 2 True  g=1058,83859649123 P=101325
+Q-F3 True 
+F-103 Filtration True 
+Vers filtre 3 True  g=1214,94385964912 P=101325
+Lavage 3 True 
+Eau DI 3 True  g=15,6105263157895 P=101325
+Pulpe 2 True  g=1199,33333333333 P=101325
+Repulpage 2 True 
+NiSO4 sature 2 True  g=1019,43333333333 P=101325
+Cristaux 179.9 g True  g=179,9 P=101325
+Humidite 2 True  g=9,46842105263158 P=101325
+Q-D2 True 
+D-102 Sechage True 
+Gateau 2 True  g=189,368421052632 P=101325
+Filtrat 1 True  g=1218,90175438596 P=101325
+Q-F2 True 
+F-102 Filtration True 
+Vers filtre 2 True  g=1408,2701754386 P=101325
+Lavage 2 True 
+Eau DI 2 True  g=18,9368421052632 P=101325
+Pulpe 1 True  g=1389,33333333333 P=101325
+Repulpage 1 True 
+NiSO4 sature 1 True  g=1180,93333333333 P=101325
+Cristaux 208.4 g True  g=208,4 P=101325
+Humidite 1 True  g=10,9684210526316 P=101325
+Q-D1 True 
+D-101 Sechage True 
+Gateau 1 True  g=219,368421052632 P=101325
+Eaux meres True  g=774,690212369613 P=101325
+Q-F1 True 
+F-101 Filtration True 
+Vers filtre 1 True  g=994,058633422244 P=101325
+Lavage 1 True 
+Eau DI 1 True  g=21,9368421052632 P=101325
+Suspension True  g=972,121791316981 P=101325
+CR-101 Cristallisation True 
+Retour a 1 atm True  g=972,121791316981 P=101325
+Q-P True 
+P-101 Reprise True 
+Concentre True  g=972,121791316981 P=12300
+Condensat True  g=930,602499083818 P=12300
+Q-CD True 
+E-103 Condenseur True 
+Vapeur H2O True  g=930,602499083818 P=12300
+Q-sep True 
+V-101 Vide 123 mbar True 
+Diphasique True  g=1902,7242904008 P=12300
+Q-EV True 
+E-102 Evaporation True 
+50 C True  g=1902,7242904008 P=101325
+Q-PH True 
+E-101 Prechauffage True 
+Solution NiSO4 True  g=1902,7242904008 P=101325
