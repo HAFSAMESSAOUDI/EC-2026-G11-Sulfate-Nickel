@@ -1,7 +1,4 @@
-# Modèles scientifiques Python
+# Calcul du lot
 
-Déposer les sources, les données d'entrée et un fichier `requirements.txt` avec les versions des dépendances. Indiquer la version Python retenue et la commande de lancement réelle.
-
-Séparer les bilans, les propriétés thermodynamiques, les équilibres solide-liquide, le solveur et les scénarios. Ajouter les contrôles utiles : fermeture des bilans, cohérence des unités, valeurs limites et comparaison à des données de référence.
-
-Aucun modèle scientifique n'est implémenté dans cette structure initiale.
+Depuis la racine, exécuter `python Python/modele.py` puis `python Python/figures.py`.
+Python 3.11.9 testé, bibliothèque standard exclusivement. Conserver les fichiers DWSIM/flux.csv et Resultats/solve.txt. Les figures sont des SVG modifiables. La courbe énergétique correspond à la grille de scénarios du modèle.

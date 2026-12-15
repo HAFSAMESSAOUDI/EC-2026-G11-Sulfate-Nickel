@@ -1,0 +1,31 @@
+ID,Courant,g/lot,°C simulés,kPa abs.,Nature visée
+S01,Solution NiSO4,1902.724,25.0,101.325,Solution
+S02,50 C,1902.724,50.0,101.325,Solution
+S03,Diphasique,1902.724,49.89,12.3,Diphasique
+S04,Vapeur H2O,930.602,49.89,12.3,Vapeur
+S05,Condensat,930.602,25.0,12.3,Eau liquide
+S06,Concentre,972.122,49.89,12.3,Solution
+S07,Retour a 1 atm,972.122,99.98,101.325,Solution
+S08,Suspension,972.122,99.98,101.325,Suspension
+S09,Eau DI 1,21.937,50.0,101.325,Eau liquide
+S10,Vers filtre 1,994.059,99.98,101.325,Suspension
+S11,Eaux meres,774.69,99.98,101.325,Solution
+S12,Gateau 1,219.368,99.98,101.325,Gâteau humide
+S13,Humidite 1,10.968,99.98,101.325,Vapeur
+S14,Cristaux 208.4 g,208.4,99.98,101.325,Hexahydrate
+S15,NiSO4 sature 1,1180.933,50.0,101.325,Solution
+S16,Pulpe 1,1389.333,99.98,101.325,Suspension
+S17,Eau DI 2,18.937,50.0,101.325,Eau liquide
+S18,Vers filtre 2,1408.27,99.98,101.325,Suspension
+S19,Filtrat 1,1218.902,99.98,101.325,Solution
+S20,Gateau 2,189.368,99.98,101.325,Gâteau humide
+S21,Humidite 2,9.468,99.98,101.325,Vapeur
+S22,Cristaux 179.9 g,179.9,99.98,101.325,Hexahydrate
+S23,NiSO4 sature 2,1019.433,50.0,101.325,Solution
+S24,Pulpe 2,1199.333,99.98,101.325,Suspension
+S25,Eau DI 3,15.611,50.0,101.325,Eau liquide
+S26,Vers filtre 3,1214.944,99.98,101.325,Suspension
+S27,Filtrat 2,1058.839,99.98,101.325,Solution
+S28,Gateau 3,156.105,99.98,101.325,Gâteau humide
+S29,Humidite 3,7.805,99.98,101.325,Vapeur
+S30,NiSO4.6H2O | 148.3 g,148.3,99.98,101.325,Hexahydrate

@@ -1,0 +1,12 @@
+﻿Parametre;Valeur;Unite;Origine
+Ni initial;133,4;g;Figure 4
+Titre Ni;70,11;g/kg;Tableau 1
+Temperature evaporation;50;degC;Choi et Azimi
+Pression absolue;12300;Pa;Choi et Azimi
+Part eau evaporee;60;%;Choi et Azimi
+Solides en repulpage;15;%;Equation 6
+Lavage sur gateau humide;10;%;Section 2.3
+Humidite libre;5;%;Hypothese
+Cristaux bruts;208,4;g;Figure 4
+Cristaux intermediaires;179,9;g;Figure 4
+Cristaux finaux;148,3;g;Figure 4

@@ -1,0 +1,19 @@
+﻿1. K. H. Choi et G. Azimi (2023), RSC Advances 13, 28501–28512.
+https://doi.org/10.1039/D3RA04280D
+PDF fourni, article crista evap.pdf, page 8 (28508), figure 4.
+Source principale du schéma, des masses et des deux repulpages.
+Extrait de la figure 4 joint, recadrage sans modification des valeurs.
+Licence CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+2. Kalakech et al., Crystallization and purification of nickel sulfate
+hexahydrate from agromining leach solution.
+https://pmc.ncbi.nlm.nih.gov/articles/PMC13697633/
+https://doi.org/10.1039/D6RA06711E
+Légendes contrôlées via le texte intégral Europe PMC (PMC13697633).
+Fig. 1, récupération hydrométallurgique. Fig. 2, montage expérimental.
+Fig. 5, lavage par déplacement du gâteau, distinct du double repulpage.
+
+3. Process Design for Direct Production of Battery Grade Nickel Sulfate.
+https://link.springer.com/article/10.1007/S40831-024-00864-9
+Fig. 1, comparaison de deux filières amont de production du sulfate de nickel.
+La lixiviation et l’extraction par solvant sont hors du périmètre retenu.

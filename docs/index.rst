@@ -1,15 +1,22 @@
-Groupe 11 — Documentation scientifique
-=============================================
+Production de sulfate de nickel hexahydraté de qualité batterie
+=====================================================================
 
-**Production de sulfate de nickel hexahydraté de qualité batterie : concentration, cristallisation et contrôle de la pureté.**
+.. rubric:: GROUPE 11   /   ÉVAPORATION ET CRISTALLISATION   /   2026
 
-Étudiants : ABAACH Maroua ; AMMAR Olaya
+**ABAACH Maroua et AMMAR Olaya** · Encadrement HAFSAMESSAOUDI
+
+Combien de nickel conserve-t-on en purifiant deux fois les cristaux obtenus par évaporation sous vide ?
+Sur le lot de Choi et Azimi, les solides passent de **208,4 à 148,3 g**. La teneur en impuretés reste le critère décisif pour qualifier le produit.
+
+.. figure:: _static/pfd.svg
+   :alt: De la solution initiale aux cristaux purifiés en deux repulpages
+   :width: 100%
+
+   Schéma du cas étudié. Les repères S01 à S30 sont détaillés au chapitre 2.
 
 .. note::
 
-   Cette documentation constitue le rapport scientifique du projet.
-   Les pages initiales sont des consignes à développer ; elles ne décrivent
-   pas une étude déjà réalisée.
+   **Résultat principal.** La fraction de nickel conservée dans les solides au cours des deux repulpages atteint 71,2 %. La simulation reproduit le bilan de masse. La conformité à une spécification batterie reste à établir.
 
 .. toctree::
    :maxdepth: 2
@@ -27,5 +34,4 @@ Groupe 11 — Documentation scientifique
    10_references
    11_reproductibilite
 
-`Dépôt source <https://github.com/HAFSAMESSAOUDI/EC-2026-G11-Sulfate-Nickel>`_ ·
-`Catalogue du module <https://github.com/HAFSAMESSAOUDI/Evaporation-Cristallisation-2026>`_
+`Dépôt source <https://github.com/HAFSAMESSAOUDI/EC-2026-G11-Sulfate-Nickel>`_ · `Catalogue du module <https://github.com/HAFSAMESSAOUDI/Evaporation-Cristallisation-2026>`_
