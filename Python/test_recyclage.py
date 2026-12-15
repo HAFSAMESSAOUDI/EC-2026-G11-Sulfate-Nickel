@@ -1,5 +1,5 @@
 import unittest
-from model import Input,simulate
+from recyclage import Input,simulate
 class Test(unittest.TestCase):
     def test_closure(self):
         for r in (0,.4,.9):

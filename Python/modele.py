@@ -1,18 +1,19 @@
 from pathlib import Path
+from parametres import M_NI, M_SEL, NI_G_KG, CP, LATENTE
 import csv
 from math import isfinite
 
 ROOT = Path(__file__).resolve().parents[1]
-F = 133.4 / 0.07011
-W = F - 133.4 * 154.75 / 58.6934
+F = 133.4 / (NI_G_KG / 1000)
+W = F - 133.4 * M_SEL / M_NI
 
 def energie(evap=60, recuperation=0):
     """Retourne eau évaporée (g), chaleur brute et externe (kJ/lot)."""
     if not (50 <= evap <= 65 and 0 <= recuperation <= 30):
         raise ValueError("Évaporation de 50 à 65 % et récupération de 0 à 30 %.")
     v = W * evap / 100
-    sensible = F / 1000 * 3.8 * 25
-    latent = v / 1000 * 2382
+    sensible = F / 1000 * CP * 25
+    latent = v / 1000 * LATENTE
     return v, sensible + latent, sensible + latent * (1 - recuperation / 100)
 
 def bilan():

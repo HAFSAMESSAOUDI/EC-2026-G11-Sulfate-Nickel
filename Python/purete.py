@@ -2,6 +2,7 @@
 Les inventaires croisant mesures et masses sont des estimations."""
 import csv
 from pathlib import Path
+from parametres import M_NI, M_SEL, M_HYDRATE, M_EAU
 from math import isclose, isfinite
 from modele import F, W, energie
 ROOT = Path(__file__).resolve().parents[1]
@@ -33,18 +34,18 @@ def analyser():
 def cristallisation(titre,evap=60):
     """Modèle binaire sans pertes avant filtration. Titre du liquide en g Ni/kg."""
     masse = F-energie(evap)[0]
-    fraction = 58.6934/(154.75+6*18.01528)
+    fraction = M_NI/(M_HYDRATE)
     c = titre/1000
     if not 0<c<fraction:
         raise ValueError("Titre hors domaine")
     sec = (133.4-masse*c)/(fraction-c)
-    if not 0<=sec<=masse or sec*(1-154.75/(154.75+6*18.01528))>W-energie(evap)[0]:
+    if not 0<=sec<=masse or sec*(1-M_SEL/(M_HYDRATE))>W-energie(evap)[0]:
         raise ValueError("Incompatible avec les bilans Ni et eau")
     return sec
 
 if __name__=="__main__":
     data=analyser()
-    print("Ni théorique (g/kg)",1000*58.6934/(154.75+6*18.01528))
+    print("Ni théorique (g/kg)",1000*M_NI/(M_HYDRATE))
     print("Cristaux avant lavage (g)",cristallisation(134.13))
     print("Titre requis pour 208,4 g",(133.4-46.5)/(F-energie()[0]-208.4)*1000)
     print("Rétention Ni (%)",100*data[-1]["Ni_figure_g"]/data[0]["Ni_figure_g"])

@@ -1,5 +1,0 @@
-# DWSIM — travail restant
-DWSIM n'est pas installé dans l'environnement de création. Aucun fichier natif de procédé complet n'a été généré ni validé. Le script fourni génère uniquement un benchmark eau pure (chauffage 25 → 50 °C, 1 kg/s), selon l'API Automation2 documentée. Sur Windows, installer pythonnet et pywin32 dans un environnement compatible avec la version DWSIM, puis lancer `python dwsim/generate_water_benchmark.py "C:\Program Files\DWSIM"` depuis la racine. Compatibilité API à vérifier.
-
-Pour le procédé salin : créer un flowsheet alimentation → chauffage → évaporateur sous vide → cristalliseur → filtre → repulping → produit, avec recyclage/purge. Vérifier les composés NiSO4 et NiSO4·6H2O, les propriétés électrolytiques et l'équilibre solide-liquide. Si indisponibles, implémenter une opération personnalisée conservant NiSO4 et H2O et documenter les paramètres. Ne pas assimiler le benchmark eau pure à cette simulation. Exporter les débits, la chaleur et la composition, comparer aux mêmes entrées Python. Ne pas présenter les résultats Python comme résultats DWSIM.
-Source API : https://dwsim.org/help/main/161-automation.html
