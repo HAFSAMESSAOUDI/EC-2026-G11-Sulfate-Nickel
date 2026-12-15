@@ -1,0 +1,63 @@
+{
+  "feed_kg_h": 10000,
+  "crystals_kg_h": 177.35998736232048,
+  "vapor_kg_h": 4890.895143235866,
+  "mother_kg_h": 4931.744869401813,
+  "recycle_kg_h": 0.0,
+  "purge_kg_h": 4931.744869401813,
+  "mother_Ni_gkg": 134.13,
+  "recovery_pct": 5.648988827148019,
+  "mass_error_kg_h": 0.0,
+  "energy_kW": 3500.031175329954,
+  "impurities": [
+    {
+      "element": "Ca",
+      "feed_kg_h": 0.2,
+      "raw_ppm": 63.76723614078184,
+      "final_ppm": 63.76723614078184,
+      "purge_kg_h": 0.18869024380394084,
+      "wash_reject_kg_h": 0.0
+    },
+    {
+      "element": "K",
+      "feed_kg_h": 0.1,
+      "raw_ppm": 5.02403007022634,
+      "final_ppm": 5.02403007022634,
+      "purge_kg_h": 0.09910893809023674,
+      "wash_reject_kg_h": 0.0
+    },
+    {
+      "element": "Na",
+      "feed_kg_h": 0.07,
+      "raw_ppm": 0.0,
+      "final_ppm": 0.0,
+      "purge_kg_h": 0.07,
+      "wash_reject_kg_h": 0.0
+    },
+    {
+      "element": "Cu",
+      "feed_kg_h": 2.1,
+      "raw_ppm": 215.76933383680012,
+      "final_ppm": 215.76933383680012,
+      "purge_kg_h": 2.061731153677529,
+      "wash_reject_kg_h": 0.0
+    },
+    {
+      "element": "Mg",
+      "feed_kg_h": 8.7,
+      "raw_ppm": 1477.6313578955726,
+      "final_ppm": 251.4928571138265,
+      "purge_kg_h": 8.437927321037472,
+      "wash_reject_kg_h": 0.2174679090031051
+    },
+    {
+      "element": "Zn",
+      "feed_kg_h": 5.5,
+      "raw_ppm": 1021.7178799403514,
+      "final_ppm": 1021.7178799403514,
+      "purge_kg_h": 5.318788129725922,
+      "wash_reject_kg_h": 0.0
+    }
+  ],
+  "quality": "Non certifiable : éléments non mesurés et modèle simplifié"
+}

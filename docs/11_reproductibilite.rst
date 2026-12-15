@@ -32,11 +32,23 @@ Ordre des opérations
    .\.venv\Scripts\python.exe -m sphinx -n -W --keep-going -b html docs docs/_build/html
    Start-Process .\docs\_build\html\index.html
 
-Une version déjà construite est fournie dans l’archive. L’ouvrir après extraction complète pour conserver la navigation, les images et les téléchargements.
+Ouvrir la page générée après compilation depuis la racine du dépôt.
+
+Scénario continu distinct du lot nominal
+-------------------------------------------------------
+
+Le calcul complémentaire étudie un débit hypothétique de 10 000 kg/h à 50 °C. Le liquide après maturation à 134,13 g Ni/kg sert de référence apparente. Les résultats continus ne sont pas comparables directement aux masses du lot. Les deux calculs partagent les masses molaires, Cp et la chaleur latente dans Python/parametres.py.
+
+.. code-block:: powershell
+
+   python Python/scenario_continu.py
+   python -m unittest discover -s Python -p "test_*.py"
+
+Le sous-dossier Resultats/continu sépare les débits simulés des mesures du lot. Les facteurs de réduction du Mg de ce scénario illustrent les pourcentages du résumé de [CA23]_ à masse de solide constante. Pour le contrôle de pureté du lot, utiliser les tableaux 5 et 7 étudiés au :doc:`07_resultats`.
 
 Traçabilité et revue
 --------------------------------------------------------------------------------
 
-L’archive représente une version locale. Aucun commit ou tag distant ne lui est encore associé. La répartition individuelle des tâches reste à renseigner par les deux étudiantes selon leurs contributions effectives.
+Le cas scientifique initial est conservé dans le commit 13c220c de la première Pull Request. La répartition individuelle des tâches reste à renseigner par les deux étudiantes selon leurs contributions effectives.
 
 Pour la revue, créer une branche de travail, conserver les résultats avec leurs scripts, puis ouvrir une Pull Request vers `main`. Indiquer la répartition des tâches et l’identifiant du commit évalué. La publication dépend du contrôle `docs-build` et de l’approbation de HAFSAMESSAOUDI.

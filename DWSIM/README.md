@@ -1,4 +1,4 @@
-﻿# Groupe 11 — Évaporation et cristallisation 2026
+# Groupe 11 — Évaporation et cristallisation 2026
 ABAACH Maroua et AMMAR Olaya · Encadrement HAFSAMESSAOUDI
 
 ## Ouverture
@@ -49,3 +49,8 @@ Les blocs CS représentent des partages massiques. Leurs phases et puissances
 ne valident pas le bilan thermique du procédé réel. Ni et Mg ne sont pas des
 composants DWSIM de ce modèle. La qualité batterie exige une analyse des
 impuretés et une spécification de référence. Elle reste à démontrer.
+
+
+## Essai auxiliaire sur eau pure
+
+Le script facultatif generate_water_benchmark.py vérifie uniquement le chauffage de 1 kg/s d’eau de 25 à 50 °C. Il nécessite pythonnet, pywin32 et le chemin d’installation de DWSIM en argument. Compatibilité non vérifiée. Ne pas utiliser ses sorties pour le bilan salin.

@@ -1,49 +1,35 @@
-# Groupe 11 — Évaporation et Cristallisation 2026
+# Groupe 11 — Évaporation et cristallisation 2026
 
-**Production de sulfate de nickel hexahydraté de qualité batterie : concentration, cristallisation et contrôle de la pureté.**
+**Production de sulfate de nickel hexahydraté de qualité batterie**
 
-**Étudiants :** ABAACH Maroua ; AMMAR Olaya  
-**Encadrement et propriétaire :** [HAFSAMESSAOUDI](https://github.com/HAFSAMESSAOUDI)
+ABAACH Maroua et AMMAR Olaya · Encadrement HAFSAMESSAOUDI
 
-> Structure initiale à compléter par les étudiants. Aucun résultat scientifique ni application fonctionnelle n'est fourni par ce modèle.
+[Documentation scientifique](https://hafsamessaoudi.github.io/EC-2026-G11-Sulfate-Nickel/) · [Contribution](CONTRIBUTING.md)
 
-[Documentation Sphinx](https://HAFSAMESSAOUDI.github.io/EC-2026-G11-Sulfate-Nickel/) · [Catalogue du module](https://github.com/HAFSAMESSAOUDI/Evaporation-Cristallisation-2026)
+## Quel calcul utiliser ?
 
-Le lien de documentation devient accessible après activation de GitHub Pages et réussite du premier déploiement.
+| Cas | Entrée | Résultats | Guide |
+| --- | --- | --- | --- |
+| Référence de laboratoire | 1 902,72 g par lot | Masses, énergie et teneurs après lavage | [Python](Python/README.md) |
+| Recyclage exploratoire | 10 000 kg/h par hypothèse | Débits stationnaires et sensibilité | [Scénario continu](Python/README.md#étude-complémentaire) |
 
-## Objectif
+Le lot de référence utilise les données de Choi et Azimi (2023). Les 148,3 g de cristaux finaux sont une cible de calibration. DWSIM véhicule la masse totale avec Water. La conformité à une spécification batterie reste à établir.
 
-Étudier le procédé attribué, établir les bilans de matière et d'énergie, justifier les modèles thermodynamiques et comparer les simulations DWSIM et Python. Développer une interface graphique et analyser les possibilités d'optimisation.
+## Reproduire le travail
 
-## Organisation
+- [DWSIM 9.0.4](DWSIM/README.md) — ouvrir le fichier natif G11_Procede_complet.dwxml.
+- [Calculs et tests](Python/README.md) — exécuter le cas de référence avant de régénérer les graphiques.
+- [Interfaces](GUI/README.md) — utiliser Tkinter pour le bilan thermique par lot ou Streamlit pour le recyclage.
+- [Résultats](Resultats/) — les CSV à la racine décrivent le lot. Le sous-dossier continu reçoit uniquement les sorties en kg/h.
+- [Présentation](Presentation/) — consignes pour la soutenance.
 
-| Dossier | Contenu attendu |
-| --- | --- |
-| `DWSIM/` | Flowsheet natif, données d'entrée et version DWSIM |
-| `Python/` | Modèles, calculs, dépendances et instructions d'exécution |
-| `GUI/` | Sources de l'interface et guide de lancement |
-| `Resultats/` | Données CSV, graphiques, scénarios et comparaison |
-| `docs/` | Documentation scientifique Sphinx en français |
-| `Presentation/` | Présentation finale : 15 diapositives maximum |
+## Construire la documentation
 
-## Installation et utilisation
-
-**DWSIM :** installer la version précisée dans `DWSIM/README.md`, puis ouvrir le fichier de simulation qui y sera indiqué. Documenter les composants, le modèle thermodynamique, les unités et la convergence.
-
-**Python et GUI :** les commandes exactes, les versions et les dépendances seront ajoutées par le groupe dans `Python/README.md` et `GUI/README.md`. Choix possibles pour la GUI : Streamlit, Dash ou PySide ; le choix doit être justifié et les sources doivent être déposées.
-
-**Application en ligne :** non déployée initialement. Ajouter son URL si le groupe choisit un hébergement compatible. GitHub Pages héberge la documentation statique ; une GUI nécessitant un serveur Python doit être lancée localement ou hébergée séparément.
-
-## Documentation Sphinx
+Avec Python 3.12 depuis la racine du dépôt, exécuter les commandes suivantes.
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\python -m pip install -r docs/requirements.txt
-.\.venv\Scripts\python -m sphinx -n -W --keep-going -b html docs docs/_build/html
+python -m pip install -r docs/requirements.txt
+python -m sphinx -n -W --keep-going -b html docs docs/_build/html
 ```
 
-Ouvrir `docs/_build/html/index.html`. Les textes Sphinx remplacent le rapport PDF traditionnel. Ils doivent intégrer équations, figures, sources, paramètres et résultats permettant de reproduire le travail.
-
-## Dépôt et validation
-
-Suivre [CONTRIBUTING.md](CONTRIBUTING.md) : branche de travail, commits explicites, Pull Request, contrôle Sphinx puis revue de l'enseignante. La fusion dans `main` déclenche la publication automatique.
+Ouvrir `docs/_build/html/index.html`. Les modifications passent par une branche et une Pull Request soumise à la revue de HAFSAMESSAOUDI.
