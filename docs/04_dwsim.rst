@@ -1,6 +1,21 @@
 Simulation du procédé avec DWSIM
 ==========================================================================================
 
+Ouvrir les deux simulations actuelles
+--------------------------------------------------------------------------------
+
+* :download:`R00 — sans retour <../DWSIM/G11_V2_R00.dwxml>`
+* :download:`R25 — retour de 25 % <../DWSIM/G11_V2_R25.dwxml>`
+
+Dans DWSIM Classic 9.0.4 sous Windows, choisir **File → Open**, puis **Zoom All** et **Solve**. Les scripts intégrés EV101, CR101 et HY101 exécutent les bilans. Les deux fichiers ont donné **68 objets calculés sur 68**. Les débits de lavage, les ajouts saturés et les séparations sont propres à chaque fichier. Changer uniquement SP101 ne reproduit pas l’autre scénario.
+
+**Lire les sorties.** Dans **Compound Amounts → Mass Fractions**, vérifier F01, puis A01. À droite de HY101, PR01 contient la ligne **NiSO4.6H2O**. Dans R25, sa fraction massique vaut 0,99999137. RJ01 rassemble les sels rejetés avec de l’eau et du sulfate de nickel dissous. H03 est une sortie d’eau.
+
+**Limite physique.** Le système comprend Water, sept sulfates équivalents et l’hydrate. Les huit pseudo-composés permettent de suivre les masses. Le paquet NRTL utilise une enthalpie idéale et des paramètres de substitution sans validation des interactions ioniques. La vapeur est traitée sur une branche d’eau séparée. La température de CR101 est imposée à 50 °C. La convergence ne démontre ni la solubilité, ni l’identité cristalline, ni les besoins réels de dimensionnement.
+
+Archive V1 — modèle sur eau seule
+--------------------------------------------------------------------------------
+
 Configuration et résolution
 --------------------------------------------------------------------------------
 

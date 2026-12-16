@@ -1,6 +1,24 @@
 Reproduction du travail
 ==========================================================================================
 
+Rejouer la V2
+--------------------------------------------------------------------------------
+
+1. Télécharger les deux fichiers du :doc:`04_dwsim`. Pour chaque fichier, lancer **Solve** dans DWSIM Classic 9.0.4. Contrôler le débit, la température et les fractions massiques de PR01, RJ01 et D01.
+2. Dans le dépôt, conserver ensemble les fichiers **R00.csv**, **R25.csv** et **controle.py** sous **Resultats/V2**. Les colonnes Water à Hydrate sont des fractions massiques. Les autres colonnes donnent le débit en g/h, la température en K, la pression en Pa ou la puissance en kW. Les cellules non applicables sont vides.
+3. Depuis la racine du dépôt, exécuter le contrôle et reconstruire les pages.
+
+.. code-block:: powershell
+
+   py -3.12 Resultats/V2/controle.py
+   py -3.12 -m pip install -r docs/requirements.txt
+   py -3.12 -m sphinx -n -W --keep-going -b html docs docs/_build/html
+
+Le contrôle attend des résidus inférieurs à 10⁻⁶ g/h. Il lit des exports sauvegardés, sans relancer DWSIM. En cas de modification, réexporter les courants dans les mêmes unités avant de comparer. Les instructions suivantes concernent les autres cas du dépôt.
+
+Reproduire les études antérieures
+--------------------------------------------------------------------------------
+
 Versions et périmètre
 --------------------------------------------------------------------------------
 

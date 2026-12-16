@@ -5,18 +5,19 @@ Production de sulfate de nickel hexahydraté de qualité batterie
 
 **ABAACH Maroua et AMMAR Olaya** · Encadrement HAFSAMESSAOUDI
 
-Combien de nickel conserve-t-on en purifiant deux fois les cristaux obtenus par évaporation sous vide ?
-Sur le lot de Choi et Azimi, les solides passent de **208,4 à 148,3 g**. La teneur en impuretés reste le critère décisif pour qualifier le produit.
+**Quel est l’effet du recyclage sur la quantité et la pureté du produit ?**
 
-.. figure:: _static/pfd.svg
-   :alt: De la solution initiale aux cristaux purifiés en deux repulpages
+Sur une heure de calcul, le débit de cristaux passe de **29,06 g/h sans retour** à **125,81 g/h avec 25 % de retour**. Les deux scénarios supposent un polissage très sélectif et des apports différents de solution saturée. La récupération globale de nickel reste inférieure à 7 %.
+
+.. figure:: _static/v2.svg
+   :alt: La solution traverse le polissage, la concentration, la cristallisation et la finition. PR01 reçoit les cristaux, RJ01 les rejets.
    :width: 100%
 
-   Schéma du cas étudié. Les repères S01 à S30 sont détaillés au chapitre 2.
+   Schéma simplifié des scénarios R00 et R25. Les branches de lavage et de recyclage sont détaillées au chapitre 2.
 
-.. note::
+**Accès direct** · :doc:`04_dwsim` · :doc:`07_resultats` · :doc:`11_reproductibilite`
 
-   **Résultat principal.** La fraction de nickel conservée dans les solides au cours des deux repulpages atteint 71,2 %. La simulation reproduit le bilan de masse. La conformité à une spécification batterie reste à établir.
+Les mesures de Choi et Azimi [CA23]_ et la première simulation sur eau servent de références historiques. Le titre calculé du produit ne certifie pas sa qualité batterie.
 
 .. toctree::
    :maxdepth: 2

@@ -1,6 +1,16 @@
 Analyse critique et optimisation
 ==========================================================================================
 
+Choix entre R00 et R25
+--------------------------------------------------------------------------------
+
+Le retour de 25 % augmente la récupération globale du nickel, mais le débit de RJ01 passe de 1,39 à 2,65 kg/h. Dans R25, environ 375,32 g/h de Ni quittent le procédé dans les liqueurs. Avant tout rejet, étudier la récupération des solutions de repulpage et leur éventuelle réutilisation séparée.
+
+Pour isoler l’effet du recyclage, comparer plusieurs taux à apports de nickel et de lavage constants. Mesurer ensuite les sélectivités de IX100 pour chaque ion. Suivre simultanément le débit de PR01, la récupération de Ni, les teneurs en Mg et Zn et la consommation thermique par kilogramme produit. Deux scénarios ne suffisent pas à fixer un optimum.
+
+Sensibilités du lot historique
+--------------------------------------------------------------------------------
+
 Quel paramètre peut-on optimiser ?
 --------------------------------------------------------------------------------
 

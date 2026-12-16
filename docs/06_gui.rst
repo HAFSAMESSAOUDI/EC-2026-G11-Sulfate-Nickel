@@ -1,6 +1,8 @@
 Interface graphique et utilisation
 ==========================================================================================
 
+**Périmètre de l’interface du dépôt.** Les repères PR01 et RJ01 et les résultats R00/R25 se consultent dans :doc:`04_dwsim` et :doc:`07_resultats`. L’interface décrite ci-dessous concerne le calcul historique. Elle ne pilote pas les deux fichiers natifs.
+
 Utilisation locale
 --------------------------------------------------------------------------------
 

@@ -1,6 +1,58 @@
 Résultats et comparaison DWSIM/Python
 ==========================================================================================
 
+Effet du retour des eaux mères
+--------------------------------------------------------------------------------
+
+Les débits sont exprimés en g/h sur une base conventionnelle d’une heure. Les résultats proviennent des :download:`courants R00 <../Resultats/V2/R00.csv>` et :download:`courants R25 <../Resultats/V2/R25.csv>`.
+
+.. csv-table::
+   :header: "Grandeur", "R00", "R25"
+   :widths: 54, 23, 23
+
+   "F01 — solution brute", "1 902,724", "1 902,724"
+   "R02 — retour interne", "0", "233,077"
+   "D01 — condensat", "922,480", "1 012,860"
+   "M01 — concentré", "966,415", "1 109,112"
+   "C01 — cristaux bruts", "40,840", "176,804"
+   "P01 — purge", "925,575", "699,230"
+   "Sa2 + Sa3 — solutions saturées", "431,182", "1 866,665"
+   "PR01 — produit final", "29,061", "125,810"
+   "RJ01 — liqueurs réunies", "1 387,900", "2 654,679"
+   "Hydrate dans PR01 (%)", "99,999159", "99,999137"
+   "Ni total entrant", "195,771", "403,413"
+   "Ni dans PR01", "6,489", "28,094"
+   "Récupération globale de Ni (%)", "3,315", "6,964"
+
+La récupération rapporte le nickel de PR01 à celui de **F01 + Sa2 + Sa3**. R02 circule à l’intérieur du procédé. Les solutions saturées apportent 144,65 g de Ni par kg. Leur débit augmente avec la quantité de cristaux à traiter. On ne peut donc pas attribuer tout le gain de produit au recyclage seul.
+
+Contrôle de la pureté
+--------------------------------------------------------------------------------
+
+Les traces sont exprimées en mg d’élément par kg de produit, après conversion des fractions massiques des sulfates. La dernière colonne reprend une spécification commerciale [CM24]_.
+
+.. csv-table::
+   :header: "Élément", "R00", "R25", "Maximum (ppm)"
+
+   "Mg", "0,951", "0,987", "10"
+   "Zn", "0,751", "0,769", "3"
+   "Cu", "0,200", "0,213", "1"
+   "Ca", "0,361", "0,355", "10"
+   "K", "0,050", "0,043", "10"
+   "Na", "0,0013", "0,0013", "50"
+
+Le titre en nickel calculé atteint **22,330 %** pour une exigence supérieure à 22,3 %. Les sept critères examinés sont satisfaits sous les hypothèses de la simulation. Les autres contaminants, les insolubles et la phase cristalline restent à vérifier. Ces chiffres ne constituent pas un certificat de conformité.
+
+Énergie et comparaison Python
+--------------------------------------------------------------------------------
+
+Sur une heure, la somme du préchauffage Q-PH et de la vaporisation QV vaut **2 367,71 kJ** en R00 et **2 583,13 kJ** en R25. La puissance retirée au condenseur QC vaut respectivement 0,6375 et 0,6999 kW. La condensation est comptée séparément. Ces valeurs excluent notamment les consommations réelles de polissage et de séchage.
+
+Le contrôle Python retrouve des résidus inférieurs à 10⁻⁶ g/h pour les deux cas. Une comparaison prédictive exigerait un modèle Python indépendant avec les mêmes apports, les mêmes partages et la même base horaire. Les écarts du lot historique ci-dessous ne mesurent donc pas l’erreur de la V2.
+
+Archive — comparaison du lot expérimental et du modèle V1
+--------------------------------------------------------------------------------
+
 Fermeture du lot
 --------------------------------------------------------------------------------
 

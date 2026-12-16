@@ -1,6 +1,8 @@
 Présentation et contexte industriel
 ==========================================================================================
 
+L’étude distingue trois questions. Quelle masse de cristaux obtient-on en PR01 ? Quelle fraction du nickel entrant récupère-t-on ? Quelles impuretés subsistent dans le produit ? Les scénarios R00 et R25 répondent à ces questions sous des hypothèses explicites. Le lot publié permet d’en discuter les limites.
+
 Contexte général
 --------------------------------------------------------------------------------
 

@@ -1,6 +1,32 @@
 Modélisation mathématique et thermodynamique
 ==========================================================================================
 
+Bilan multicomposant de la V2
+--------------------------------------------------------------------------------
+
+La solution F01 contient 1 902,724 g/h. Les teneurs élémentaires en g/kg sont celles du tableau 1 de [CA23]_ pour la solution réelle. On utilise 70,11 de Ni, 0,87 de Mg, 0,55 de Zn, 0,21 de Cu, 0,02 de Ca, 0,01 de K et 0,007 de Na. Chaque élément est converti en sulfate équivalent par le rapport des masses molaires en tenant compte de deux atomes de K ou Na par formule. L’eau complète le bilan.
+
+IX100 retient dans A01 99,9 % du nickel et de l’eau, et 0,5 % de chaque sel impur. Il s’agit d’une hypothèse de séparation. Pour une fraction de retour :math:`r`, le modèle impose
+
+.. math::
+
+   R_{02}=r L_{01},\qquad P_{01}=(1-r)L_{01},\qquad
+   V=0{,}60\,(m_{eau,F02}+m_{eau,R02}).
+
+À 50 °C, CR101 fixe la fraction massique de Ni dans la liqueur à :math:`x=0{,}13413`. Soient :math:`m` la masse horaire du concentré, :math:`N` celle de Ni, :math:`y=58{,}6934/262{,}84168` le titre du cristal idéal et :math:`q_i` les grammes de sulfate impur entraîné par gramme d’hydrate. Le bilan de Ni détermine le débit :math:`C` d’hydrate hors impuretés.
+
+.. math::
+
+   N=yC+x\left[m-C(1+\sum_i q_i)\right],\qquad
+   C=\frac{N-xm}{y-x(1+\sum_i q_i)}.
+
+Le script utilise :math:`q_i=K_i m_i/N` avec :math:`m_i` le débit du sulfate impur dans M01. Dans l’ordre Mg, Zn, Cu, Ca, K, Na, les coefficients valent environ 0,11282, 0,15013, 0,04080, 0,27265, 0,70110 et 0,01113. Ils extrapolent les teneurs après lavage avec une rétention supposée de 90 % au premier filtre. Les deux repulpages reprennent les rapports de masses 179,9/208,4 et 148,3/179,9. Les partages sont fixés par scénario. Les valeurs de sodium sous la résolution des tableaux sont modélisées par des traces hypothétiques.
+
+**Eau liée.** HY101 associe une mole de NiSO₄ à six moles d’eau déjà présentes dans C13. La masse molaire de l’hydrate vaut 262,84168 g/mol. Cette opération change la représentation des composants sans ajouter de matière ni calculer une chaleur de réaction.
+
+Modèle historique du lot
+--------------------------------------------------------------------------------
+
 Base du bilan matière
 --------------------------------------------------------------------------------
 

@@ -1,6 +1,24 @@
 Étapes de production et PFD
 ==========================================================================================
 
+Circuit actuel R00 et R25
+--------------------------------------------------------------------------------
+
+.. figure:: _static/v2.svg
+   :width: 100%
+   :alt: Chemin du nickel et collecte des effluents de la V2
+
+   PR01 est le produit. H03 évacue l’eau libre du dernier séchage.
+
+1. **F01 → IX100 → A01.** Le séparateur dirige la majeure partie des sels indésirables vers J01. La solution épurée rejoint le préchauffeur E101.
+2. **EV101 et E103.** Le retour R02 rejoint la charge chauffée. EV101 isole 60 % de l’eau disponible. E103 vaporise cette eau à 12 300 Pa, puis E102 la condense à 25 °C en D01. Le concentré M01 rejoint CR101.
+3. **CR101 → SP101.** La liqueur L01 est partagée entre P01 et R01. RC101 ferme la boucle vers R02. La fraction renvoyée vaut 0 ou 25 % de L01.
+4. **C01 → C13.** Les cristaux sont lavés, filtrés et séchés. Deux repulpages avec Sa2 et Sa3 suivent, chacun avec lavage, filtration et séchage. Les eaux de lavage W11 à W13 sont des entrées externes.
+5. **HY101 → PR01.** Le bloc regroupe le sel et son eau liée sous un seul nom de composé. MX201 réunit J01, P01, L11, L12 et L13 dans RJ01. Cette liqueur contient encore du nickel. D01 et les trois eaux libres H01 à H03 restent séparés.
+
+Schéma historique du lot de référence
+--------------------------------------------------------------------------------
+
 .. figure:: _static/pfd.svg
    :alt: Schéma des opérations, du préchauffage aux deux repulpages
    :width: 100%

@@ -1,6 +1,14 @@
 Développement et simulation avec Python
 ==========================================================================================
 
+Contrôle Python des simulations actuelles
+--------------------------------------------------------------------------------
+
+Le :download:`script de contrôle <../Resultats/V2/controle.py>` lit les exports des deux scénarios. Pour chaque composant, il additionne les entrées externes, décompose le produit en sel et eau liée et retranche les sorties. Il vérifie séparément les cinq arrivées de MX201. Il lève une erreur si un résidu dépasse 10⁻⁶ g/h. Ce calcul teste les bilans sur les sorties DWSIM. Il ne prédit pas indépendamment la cristallisation.
+
+Calcul Python du lot historique
+--------------------------------------------------------------------------------
+
 Organisation du calcul
 --------------------------------------------------------------------------------
 

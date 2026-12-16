@@ -19,3 +19,9 @@ Les ressources en ligne ont été consultées le 15 décembre 2026. Les données
 * Python Software Foundation, `documentation Tkinter <https://docs.python.org/3/library/tkinter.html>`_. Interface de calcul locale.
 * Projet Sphinx, `documentation du générateur <https://www.sphinx-doc.org/>`_. Compilation du rapport avec la version 9.1.0.
 * HAFSAMESSAOUDI (2026), `dépôt du groupe 11 <https://github.com/HAFSAMESSAOUDI/EC-2026-G11-Sulfate-Nickel>`_ et `procédure de contribution <https://github.com/HAFSAMESSAOUDI/EC-2026-G11-Sulfate-Nickel/blob/main/CONTRIBUTING.md>`_.
+
+
+Spécification utilisée pour PR01
+--------------------------------------------------------------------------------
+
+.. [CM24] Coremax Corporation, *Nickel Sulfate – Battery Grade*, version 8, 2 juillet 2024, page 1. `Fiche commerciale <https://www.coremaxcorp.com/uploads/product/Battery_Materials/Nickel_Sulfate_Battery_V2.pdf>`_. Ce cahier des charges est propre au fournisseur.
