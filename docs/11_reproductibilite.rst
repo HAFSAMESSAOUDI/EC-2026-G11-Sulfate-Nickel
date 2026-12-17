@@ -24,7 +24,7 @@ Versions et périmètre
 
 Cette édition locale du 15 décembre 2026 est destinée à ABAACH Maroua et AMMAR Olaya, groupe 11. Les calculs et l’interface ont été testés avec Python 3.11.9 et Tk 8.6 sous Windows. Le rapport utilise Python 3.12.16 et Sphinx 9.1.0. Une installation Python 3.12 avec Tcl/Tk permet de réunir ces usages.
 
-Le dossier `DWSIM` contient le modèle et les entrées. Les scripts `Python/modele.py` et `GUI/app.py` utilisent la bibliothèque standard. Les résultats numériques se trouvent dans `Resultats`. Conserver ces quatre répertoires au même niveau que `docs` pour les inclusions Sphinx.
+Le dossier `DWSIM` contient le modèle et les entrées. Les scripts `Python/modele.py` et `GUI/app_thermique.py` utilisent la bibliothèque standard. Les résultats numériques se trouvent dans `Resultats`. Conserver ces quatre répertoires au même niveau que `docs` pour les inclusions Sphinx.
 
 Ordre des opérations
 --------------------------------------------------------------------------------
@@ -40,7 +40,7 @@ Ordre des opérations
    .\.venv\Scripts\python.exe Python/purete.py
    .\.venv\Scripts\python.exe Python/test_purete.py
    .\.venv\Scripts\python.exe Python/figures.py
-   .\.venv\Scripts\python.exe GUI/app.py
+   .\.venv\Scripts\python.exe GUI/app_thermique.py
 
 3. Vérifier le scénario 60 % et 20 % du chapitre 6 puis fermer la fenêtre. Les figures utilisent les CSV et le journal `Resultats/solve.txt`. Ce journal doit être mis à jour si le calcul natif change.
 4. Construire le rapport en traitant les avertissements comme des erreurs.

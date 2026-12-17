@@ -1,0 +1,11 @@
+propriete,valeur,unite,statut,source
+Masse molaire Ni,58.6934,g/mol,Constante,cahier p.5
+Masse molaire NiSO4,154.75,g/mol,Constante,cahier p.5
+Masse molaire H2O,18.01528,g/mol,Constante,cahier p.5
+Masse molaire NiSO4·6H2O,262.84,g/mol,Constante,cahier p.5
+Capacité thermique,3.8,kJ/(kg·K),Hypothèse initiale à 50 °C,cahier p.6
+Chaleur latente,2382,kJ/kg,Approximation initiale à 50 °C,cahier p.6
+Densité de l’alimentation,1.26848,kg/L,Rapport masse / volume nominal,cahier p.4
+Viscosité,,,Donnée indisponible,Aucune corrélation intégrée
+Élévation du point d’ébullition,,,Donnée indisponible,Pression comparée à l’eau pure
+Enthalpie de cristallisation,,,À renseigner selon hydrate et température,

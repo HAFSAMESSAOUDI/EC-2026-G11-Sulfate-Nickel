@@ -1,0 +1,1 @@
+"""Interface française du simulateur."""

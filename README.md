@@ -1,5 +1,10 @@
 # Groupe 11 — Évaporation et cristallisation 2026
 
+## Application Streamlit du groupe 11
+
+Sous Windows avec Python 3.12, lancer [LANCER_APPLICATION.bat](LANCER_APPLICATION.bat) après extraction du dépôt complet. Le mode C ouvre R25 et permet de choisir R00 ou un essai personnalisé. Voir le [guide des interfaces](GUI/README.md).
+
+
 **Production de sulfate de nickel hexahydraté de qualité batterie**
 
 ABAACH Maroua et AMMAR Olaya · Encadrement HAFSAMESSAOUDI

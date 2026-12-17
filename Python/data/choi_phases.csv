@@ -1,0 +1,11 @@
+phase,etape,Ca,K,Na,Cu,Mg,Ni,Zn
+Liquide,25 % d’évaporation,0.02,0.02,0.01,0.16,1.00,99.35,0.78
+Liquide,50 % d’évaporation,0.04,0.03,0.01,0.20,1.32,134.06,1.03
+Liquide,60 % d’évaporation,0.03,0.04,0.02,0.31,1.76,137.84,1.33
+Liquide,Après maturation,0.03,0.04,0.02,0.32,1.72,134.13,1.33
+Liquide,Eaux mères,0.04,0.04,0.02,0.31,1.73,137.73,1.32
+Liquide,Eau de lavage usée,0.03,0.01,0.00,0.06,0.69,104.55,0.54
+Solide,60 % d’évaporation,0.05,0.01,0.00,0.16,1.52,235.07,1.26
+Solide,Après maturation,0.08,0.02,0.00,0.18,1.55,229.73,1.29
+Solide,Avant lavage,0.07,0.08,0.00,0.11,1.30,228.49,1.08
+Solide,Après lavage,0.07,0.09,0.00,0.11,1.26,229.91,1.06

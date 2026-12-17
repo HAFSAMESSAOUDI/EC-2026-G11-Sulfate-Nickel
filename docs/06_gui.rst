@@ -1,16 +1,23 @@
 Interface graphique et utilisation
 ==========================================================================================
 
-**Périmètre de l’interface du dépôt.** Les repères PR01 et RJ01 et les résultats R00/R25 se consultent dans :doc:`04_dwsim` et :doc:`07_resultats`. L’interface décrite ci-dessous concerne le calcul historique. Elle ne pilote pas les deux fichiers natifs.
+Simulateur Streamlit et mode C
+--------------------------------------------------------------------------------
 
-Utilisation locale
+Depuis la racine sous Windows, lancer **LANCER_APPLICATION.bat** avec Python 3.12. Le premier démarrage peut demander une connexion pour installer les dépendances. Streamlit permet de modifier les paramètres et de consulter les bilans et courbes dans le navigateur local.
+
+Le **mode C** ouvre R25. Choisir R00 pour désactiver le retour ou **Essai personnalisé** pour ajuster les réglages. Le PFD permet de sélectionner une opération et ses courants. La page Purification distingue les concentrations en ppm et la part de chaque élément dirigée vers PR01 et RJ01. Exporter le classeur pour conserver les résultats.
+
+La page DWSIM / Python lit les exports sauvegardés des deux références et les compare au bilan recalculé. Elle ne lance pas DWSIM. Les modes A et B conservent les études expérimentale et prédictive antérieures.
+
+Bilan thermique historique
 --------------------------------------------------------------------------------
 
 L’interface Tkinter partage la fonction `energie()` avec le calcul par lots. Nous avons retenu Tkinter pour exécuter l’outil hors ligne, sans serveur ni dépendance scientifique supplémentaire. Depuis la racine du projet, lancer sous Windows avec Python équipé de Tcl/Tk.
 
 .. code-block:: powershell
 
-   python GUI/app.py
+   python GUI/app_thermique.py
 
 Exemple de calcul
 --------------------------------------------------------------------------------
